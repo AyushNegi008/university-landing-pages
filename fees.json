@@ -1,0 +1,9 @@
+{
+    "university": "Techno India University",
+    "courses": [
+      { "name": "B.Tech", "fees": "₹1,20,000 - ₹1,50,000 / year" },
+      { "name": "MBA", "fees": "₹1,80,000 / year" },
+      { "name": "B.Sc", "fees": "₹1,10,000 / year" }
+    ]
+  }
+  
